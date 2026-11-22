@@ -45,9 +45,9 @@ In memoria la partita è un oggetto `Game`. Per salvarla, `GameContextSaveTransl
 
 Poi `GameSaverReader.saveGame` lo scrive in `saves/gameSave.json`, sovrascrivendo il salvataggio precedente: lo slot è uno solo. La partita viene salvata quando il giocatore preme "Salva partita" nel menu di pausa, oppure "Menù principale", che salva prima di uscire.
 
-Siccome le carte da giocare stanno nel salvataggio, una carta aggiunta a `cards.json` compare solo nelle partite nuove, non in quelle già salvate.
-
 Per caricarla, `GameSaverReader.loadSavedGame` legge il file e `GameContextSaveTranslator.translateToGame` ricostruisce il `Game` con il nome del giocatore, le carte da giocare (`npcsInOrder`) e quelle già giocate (`doneNpcs`), poi imposta i parametri salvati. Il costruttore usato per il caricamento non mescola le carte, quindi la partita riprende dalla stessa carta e con lo stesso ordine.
+
+Siccome le carte da giocare stanno nel salvataggio, una carta aggiunta a `cards.json` compare solo nelle partite nuove, non in quelle già salvate.
 
 Se il file manca o non si riesce a leggere, `loadSavedGame` restituisce `null` e il menu principale fa iniziare una nuova partita.
 
