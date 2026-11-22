@@ -1,4 +1,4 @@
-Tutte le classi sono nel package `it.unicam.rpg`.
+Tutte le classi sono nel package `it.unicam.cs.mpgc.rpg129639`.
 
 ## Avvio
 
