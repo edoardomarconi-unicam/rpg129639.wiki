@@ -1,5 +1,3 @@
-# Funzionalità
-
 ## Menu principale
 
 Il menu principale ha tre pulsanti:
