@@ -70,6 +70,7 @@ Tutte le classi sono nel package `it.unicam.cs.mpgc.rpg129639`.
 |---|---|
 | `CardLoader` | Legge tutte le carte da `src/main/resources/data/cards.json`. |
 | `NpcSerializerDeserializer` | Adapter Gson. In lettura usa il campo `type` del JSON per decidere se creare un `NpcWithEffect` o un `NpcWithNoEffect`, in scrittura lo aggiunge. |
-| `GameContextSave` | Contiene i dati della partita da salvare: nome del giocatore, parametri, carte già giocate e carte ancora da giocare nel loro ordine. || `GameContextSaveTranslator` | Converte un `Game` in un `GameContextSave` e viceversa. |
+| `GameContextSave` | Contiene i dati della partita da salvare: nome del giocatore, parametri, carte già giocate e carte ancora da giocare nel loro ordine. |
+| `GameContextSaveTranslator` | Converte un `Game` in un `GameContextSave` e viceversa. |
 | `GameSaverReader` | Scrive, legge e cancella il salvataggio in `saves/gameSave.json`. |
 | `SettingsLoaderSaver` | Scrive e legge le impostazioni in `config/settings.json`. Se il file manca o è illeggibile restituisce le impostazioni di default. |
