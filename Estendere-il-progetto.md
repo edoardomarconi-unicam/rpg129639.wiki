@@ -1,6 +1,5 @@
 ## Aggiungere carte
-
-Si aggiunge un oggetto in `src/main/resources/data/cards.json` con il formato descritto in [Dati e persistenza](Dati-e-persistenza), senza toccare il codice. I salvataggi esistenti restano validi e le carte nuove finiscono tra quelle ancora da giocare.
+Si aggiunge un oggetto in `src/main/resources/data/cards.json` con il formato descritto in [Dati e persistenza](Dati-e-persistenza), senza toccare il codice. I salvataggi esistenti restano validi, ma le carte nuove compaiono solo a partire dalla prossima nuova partita.
 
 ## Aggiungere un tipo di personaggio
 
