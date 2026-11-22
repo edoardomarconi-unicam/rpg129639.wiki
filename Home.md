@@ -1,6 +1,6 @@
 # La strada non è casa
 
-È un gioco di carte a scelte, scritto in JavaFX. Il giocatore è un ragazzo di strada e a ogni turno un personaggio gli fa una richiesta, a cui risponde scegliendo una delle due opzioni. Ogni scelta modifica quattro parametri: _salute_, _istruzione_, _paura_ e _legame con la strada_. La partita finisce quando un parametro arriva al suo limite o quando le carte sono finite.
+È un gioco di carte a scelte, scritto in JavaFX. Il giocatore è un ragazzo di strada nella città di Soddo (Etiopia) e a ogni turno un personaggio gli fa una richiesta, a cui risponde scegliendo una delle due opzioni. Ogni scelta modifica quattro parametri: _salute_, _istruzione_, _paura_ e _legame con la strada_. La partita finisce quando un parametro arriva al suo limite o quando le carte sono finite.
 
 Il gioco contiene 15 carte di prova.
 
