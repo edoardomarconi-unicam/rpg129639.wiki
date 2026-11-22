@@ -8,19 +8,19 @@ Il menu principale ha tre pulsanti:
 
 ## Inserimento del nome
 
-Il giocatore scrive il suo nome, al massimo 20 caratteri. Finché il campo è vuoto o contiene solo spazi, il pulsante "Inizia partita" resta disattivato. La partita parte anche premendo Invio nel campo, mentre "Indietro" riporta al menu principale.
+Il giocatore scrive il suo nome, al massimo 20 caratteri. Finché il campo è vuoto o contiene solo spazi, il pulsante "Inizia partita" resta disattivato (il fatto che rimanga disattivato anche in seguito all'inserimento di soli spazi bianchi è stato consigliato da ClaudeAI). La partita parte anche premendo Invio nel campo, mentre "Indietro" riporta al menu principale.
 
 ## Partita
 
-In alto ci sono quattro barre con i valori attuali di salute, istruzione, paura e legame con la strada, e accanto il pulsante ☰ che apre il menu di pausa. Al centro c'è la carta con la richiesta del personaggio e i due pulsanti di risposta, in basso il nome e il ruolo del personaggio.
+In alto ci sono quattro barre con i valori attuali di _salute_, _istruzione_, _paura_ e _legame con la strada_, e accanto il pulsante ☰ che apre il menu di pausa. Al centro c'è la carta con la richiesta del personaggio e i due pulsanti di risposta, in basso il nome e il ruolo del personaggio.
 
-Quando il giocatore risponde, gli effetti della scelta vengono moltiplicati per il fattore della difficoltà e sommati ai parametri. Le barre si aggiornano e compare la carta successiva. Alcune carte non hanno effetti e servono solo a dare atmosfera.
+Quando il giocatore risponde, gli effetti della scelta vengono moltiplicati per il fattore della difficoltà, per poi essere sommati ai parametri del giocatori (barre in alto della schermata di gioco). Le barre si aggiornano e compare la carta successiva. Alcune carte non hanno effetti e servono solo a dare atmosfera.
 
 Tutti i parametri partono da 50. La partita finisce quando:
 
-- paura o legame con la strada arrivano a 100 o più;
-- salute o istruzione scendono a 0 o meno;
-- le carte sono finite (il mazzo ne ha 15).
+- _paura_ o _legame con la strada arrivano_ a 100 o più;
+- _salute_ o _istruzione_ scendono a 0 o meno;
+- le carte sono finite (il mazzo, nella versione base del gioco, ne ha 15).
 
 ## Fine partita
 
