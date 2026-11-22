@@ -38,6 +38,7 @@ In memoria la partita è un oggetto `Game`. Per salvarla, `GameContextSaveTransl
     "values": { "BROTHERHOOD": 55, "FEAR": 46, "HEALTH": 48, "EDUCATION": 50 }
   },
   "doneNpcs": [ { "type": "with-effect", "name": "Abebe", "...": "..." } ]
+  "npcsinOrder": [ {"type": "with-effect", "name": "Meron", "...": "..."} ]
 }
 ```
 
